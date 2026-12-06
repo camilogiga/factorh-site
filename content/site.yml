@@ -8,6 +8,7 @@ menu:
   a_2: Cómo trabajamos
   a_3: Nosotros
   a_4: Solicitar diagnóstico
+  a_5: Preguntas
 pie:
   p_1: Que te encuentren tus [[pacientes.]]
   a_1: Solicitar diagnóstico
@@ -20,3 +21,4 @@ pie:
   a_5: Contacto
   a_6: Política de datos
   span_3: Pacientes indicados, con respaldo.
+  a_7: Preguntas frecuentes

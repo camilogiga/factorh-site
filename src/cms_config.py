@@ -8,12 +8,12 @@ import re, pathlib, yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = [("index", "Inicio"), ("servicios", "Servicios"), ("como-trabajamos", "Cómo trabajamos"),
-         ("nosotros", "Nosotros"), ("contacto", "Contacto"), ("politica-datos", "Política de datos"),
+         ("nosotros", "Nosotros"), ("preguntas-frecuentes", "Preguntas frecuentes"), ("contacto", "Contacto"), ("politica-datos", "Política de datos"),
          ("404", "Página no encontrada"), ("site", "Menú, pie de página y correo (todas las páginas)")]
 KIND = {"h1": "Título", "h2": "Título de sección", "h3": "Subtítulo", "h4": "Subtítulo", "p": "Texto",
         "a": "Botón o enlace", "li": "Elemento de lista", "span": "Texto", "strong": "Texto en negrita",
         "label": "Campo del formulario", "button": "Botón", "option": "Opción de la lista", "figcaption": "Pie de foto",
-        "blockquote": "Cita", "texto": "Texto", "alt": "Descripción de la foto (Google y lectores de pantalla)",
+        "blockquote": "Cita", "summary": "Pregunta", "texto": "Texto", "alt": "Descripción de la foto (Google y lectores de pantalla)",
         "aria": "Nombre para lectores de pantalla", "placeholder": "Ayuda dentro del campo", "title": "Texto al pasar el mouse",
         "titulo": "Título en la pestaña y en Google", "descripcion": "Descripción en Google y al compartir",
         "correo": "Correo de contacto (enlaces y destino del formulario)"}

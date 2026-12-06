@@ -1,0 +1,46 @@
+google:
+  titulo: Factor H, preguntas frecuentes
+  descripcion: 'Respuestas a lo que nos preguntan los médicos antes de empezar a comunicar: redes, prestigio, inteligencia artificial, ética y tiempo. Con datos de McKinsey.'
+encabezado:
+  p_1: Preguntas frecuentes
+  h1_1: Lo que nos preguntan los médicos antes de empezar.
+  p_2: '_Así creas que no tienes que comunicar, el mundo ya está comunicando sobre lo que tú sabes._'
+objeciones:
+  h2_1: “¿Y yo para qué tengo que comunicar?”
+  p_1: Las dudas que más escuchamos, respondidas con datos del reporte Future of Wellness 2027 de McKinsey.
+  summary_1: Con lo que hago ya es suficiente. ¿Para qué comunicar?
+  p_2: Porque tus pacientes ya no deciden solo por recomendación. Antes de llegar a consulta pasan por Google, por la IA, por YouTube y por redes. Si tú no estás ahí, deciden con lo que encuentran, y eso lo explica otra persona, a veces bien y a veces mal.
+  span_1: 'Según McKinsey, más de la mitad de los consumidores ya usa la IA como fuente de salud y bienestar, y el camino de decisión pasa hoy por chats de IA, redes, creadores y expertos.'
+  p_3: '**En Factor H te acompañamos** para que tu conocimiento esté donde tus pacientes buscan, con tu voz y tu criterio.'
+  summary_2: No quiero exponerme en redes. ¿Igual tengo que comunicar?
+  p_4: Comunicar no es exponerse ni bailar en redes. Un sitio web claro, un perfil de Google en orden, artículos, una columna, un podcast o una charla en un congreso también te hacen encontrable y verificable. Son formas sobrias de estar, y además alimentan lo que responde la IA cuando alguien pregunta por tu especialidad.
+  span_2: 'McKinsey recomienda invertir en ser encontrable en todos esos canales, incluida la optimización para motores de IA generativa (GEO). Y advierte que la confianza la gana quien deja verificar la respuesta de la IA, muestra de dónde sale una recomendación y da acceso fácil a un experto humano.'
+  p_5: '**En Factor H te acompañamos** a elegir los formatos que van contigo y a cuidar tu imagen profesional en cada uno.'
+  summary_3: Ya tengo prestigio. ¿No es suficiente?
+  p_6: Tu prestigio es la base. Pero el prestigio que no se ve en línea no aparece en Google ni en la respuesta de la IA. La reputación se construye con hechos y se mantiene con constancia, cuando lo que sabes y lo que has hecho se puede encontrar y verificar.
+  span_3: 'Según McKinsey, en Estados Unidos el 14 % de los consumidores dice que los médicos reconocidos en redes influyen en lo que compran para su salud y bienestar, más que los influenciadores (9 %) y que los chatbots de IA (8 %).'
+  p_7: '**En Factor H te acompañamos** a convertir tu trayectoria en presencia: formación, publicaciones, congresos y experiencia, contadas con hechos.'
+  summary_4: No busco más pacientes. ¿Esto es para mí?
+  p_8: Sí. No se trata de volumen. Se trata de reputación, de confianza y de que te encuentren los pacientes indicados. Y si te interesa la educación en salud pública, como la donación de órganos o la prevención, se trata de que tu mensaje llegue a quien lo necesita.
+  span_4: 'McKinsey encontró que la gente usa la IA, pero sigue confiando en personas. En Estados Unidos, el 40 % teme que los consejos de salud de la IA sean inexactos, y la recomendación de un profesional de la salud (30 %) pesa mucho más que la de un chatbot (8 %).'
+  p_9: '**En Factor H te acompañamos** a ser esa persona en la que confían, con el ritmo y los temas que tú defines.'
+  summary_5: ¿La IA no va a reemplazar la consulta?
+  p_10: Los datos dicen lo contrario. La mayoría usa la IA para entender un diagnóstico o un tratamiento que ya recibió, no para dejar de ir al médico. Tu paciente llega a consulta con lo que le dijo ChatGPT y busca a alguien que le dé criterio.
+  span_5: 'Según McKinsey, solo el 14 % de quienes usan IA dejó de ir al médico por la respuesta de un chatbot. Y de la cuarta parte de consumidores que no la usará para su salud este año, casi la mitad dice que prefiere a un experto humano.'
+  p_11: '**En Factor H te acompañamos** para que tus pacientes encuentren tu criterio antes, durante y después de la consulta.'
+  p_12: 'Fuente de las cifras: McKinsey & Company, _Future of Wellness 2027: Inside the $2.7 trillion takeover_ (noviembre de 2026), encuesta a más de 10.000 consumidores en China, Alemania, Reino Unido y Estados Unidos, los mercados que marcan las tendencias de bienestar que llegan a Colombia.'
+  a_1: Leer el reporte de McKinsey (en inglés)
+como_trabajamos:
+  h2_1: Sobre cómo trabajamos
+  summary_1: ¿Comunicar no va en contra de la ética médica?
+  p_1: No, si se hace bien. Todo lo que publicamos cumple el Código de Ética Médica (Ley 23 de 1981), la Ley 1164 de 2007 y la Ley 1581 de 2012. Hechos y no adjetivos, sin promesas de resultados ni precios como gancho, y ningún caso de paciente sin su autorización por escrito. Nada se publica sin tu aprobación.
+  a_1: Conoce nuestro marco ético
+  summary_2: ¿Cuánto tiempo me toca dedicarle?
+  p_2: Unas dos horas al mes. Una reunión de 30 minutos para definir los temas, la aprobación de las piezas por WhatsApp y una segunda reunión para ajustes e ideas nuevas. Tú hablas y apruebas. Nosotros hacemos el resto.
+  a_2: Ver un mes típico
+  summary_3: ¿Por dónde empiezo?
+  p_3: Por un Diagnóstico Factor H. Revisamos cómo te encuentran hoy tus pacientes y tu presencia digital, y te entregamos una hoja de ruta de seis meses.
+  a_3: Ver el Diagnóstico
+cierre:
+  p_1: ¿Tienes otra pregunta? La conversamos.
+  a_1: Escríbenos

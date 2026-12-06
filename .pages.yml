@@ -885,6 +885,154 @@ content:
     - name: p_2
       label: 'Texto: Nuestro símbolo es esa gráfica: el tallo alto son los…'
       type: text
+- name: preguntas-frecuentes
+  label: Preguntas frecuentes
+  type: file
+  path: content/preguntas-frecuentes.yml
+  fields:
+  - name: google
+    label: Google y pestaña del navegador
+    type: object
+    fields:
+    - name: titulo
+      label: 'Título en la pestaña y en Google: Factor H, preguntas frecuentes'
+      type: string
+    - name: descripcion
+      label: 'Descripción en Google y al compartir: Respuestas a lo que nos preguntan los médicos antes de…'
+      type: text
+  - name: encabezado
+    label: 'Sección: Lo que nos preguntan los médicos antes de empezar.'
+    type: object
+    fields:
+    - name: p_1
+      label: 'Texto: Preguntas frecuentes'
+      type: string
+    - name: h1_1
+      label: 'Título: Lo que nos preguntan los médicos antes de empezar.'
+      type: string
+    - name: p_2
+      label: 'Texto: Así creas que no tienes que comunicar, el mundo ya está…'
+      type: text
+  - name: objeciones
+    label: 'Sección: “¿Y yo para qué tengo que comunicar?”'
+    type: object
+    fields:
+    - name: h2_1
+      label: 'Título de sección: “¿Y yo para qué tengo que comunicar?”'
+      type: string
+    - name: p_1
+      label: 'Texto: Las dudas que más escuchamos, respondidas con datos del…'
+      type: text
+    - name: summary_1
+      label: 'Pregunta: Con lo que hago ya es suficiente. ¿Para qué comunicar?'
+      type: string
+    - name: p_2
+      label: 'Texto: Porque tus pacientes ya no deciden solo por recomendación.…'
+      type: text
+    - name: span_1
+      label: 'Texto: Según McKinsey, más de la mitad de los consumidores ya usa…'
+      type: text
+    - name: p_3
+      label: 'Texto: En Factor H te acompañamos para que tu conocimiento esté…'
+      type: text
+    - name: summary_2
+      label: 'Pregunta: No quiero exponerme en redes. ¿Igual tengo que comunicar?'
+      type: string
+    - name: p_4
+      label: 'Texto: Comunicar no es exponerse ni bailar en redes. Un sitio web…'
+      type: text
+    - name: span_2
+      label: 'Texto: McKinsey recomienda invertir en ser encontrable en todos…'
+      type: text
+    - name: p_5
+      label: 'Texto: En Factor H te acompañamos a elegir los formatos que van…'
+      type: text
+    - name: summary_3
+      label: 'Pregunta: Ya tengo prestigio. ¿No es suficiente?'
+      type: string
+    - name: p_6
+      label: 'Texto: Tu prestigio es la base. Pero el prestigio que no se ve en…'
+      type: text
+    - name: span_3
+      label: 'Texto: Según McKinsey, en Estados Unidos el 14 % de los…'
+      type: text
+    - name: p_7
+      label: 'Texto: En Factor H te acompañamos a convertir tu trayectoria en…'
+      type: text
+    - name: summary_4
+      label: 'Pregunta: No busco más pacientes. ¿Esto es para mí?'
+      type: string
+    - name: p_8
+      label: 'Texto: Sí. No se trata de volumen. Se trata de reputación, de…'
+      type: text
+    - name: span_4
+      label: 'Texto: McKinsey encontró que la gente usa la IA, pero sigue…'
+      type: text
+    - name: p_9
+      label: 'Texto: En Factor H te acompañamos a ser esa persona en la que…'
+      type: text
+    - name: summary_5
+      label: 'Pregunta: ¿La IA no va a reemplazar la consulta?'
+      type: string
+    - name: p_10
+      label: 'Texto: Los datos dicen lo contrario. La mayoría usa la IA para…'
+      type: text
+    - name: span_5
+      label: 'Texto: Según McKinsey, solo el 14 % de quienes usan IA dejó de ir…'
+      type: text
+    - name: p_11
+      label: 'Texto: En Factor H te acompañamos para que tus pacientes…'
+      type: text
+    - name: p_12
+      label: 'Texto: Fuente de las cifras: McKinsey & Company, Future of…'
+      type: text
+    - name: a_1
+      label: 'Botón o enlace: Leer el reporte de McKinsey (en inglés)'
+      type: string
+  - name: como_trabajamos
+    label: 'Sección: Sobre cómo trabajamos'
+    type: object
+    fields:
+    - name: h2_1
+      label: 'Título de sección: Sobre cómo trabajamos'
+      type: string
+    - name: summary_1
+      label: 'Pregunta: ¿Comunicar no va en contra de la ética médica?'
+      type: string
+    - name: p_1
+      label: 'Texto: No, si se hace bien. Todo lo que publicamos cumple el…'
+      type: text
+    - name: a_1
+      label: 'Botón o enlace: Conoce nuestro marco ético'
+      type: string
+    - name: summary_2
+      label: 'Pregunta: ¿Cuánto tiempo me toca dedicarle?'
+      type: string
+    - name: p_2
+      label: 'Texto: Unas dos horas al mes. Una reunión de 30 minutos para…'
+      type: text
+    - name: a_2
+      label: 'Botón o enlace: Ver un mes típico'
+      type: string
+    - name: summary_3
+      label: 'Pregunta: ¿Por dónde empiezo?'
+      type: string
+    - name: p_3
+      label: 'Texto: Por un Diagnóstico Factor H. Revisamos cómo te encuentran…'
+      type: text
+    - name: a_3
+      label: 'Botón o enlace: Ver el Diagnóstico'
+      type: string
+  - name: cierre
+    label: 'Sección: ¿Tienes otra pregunta? La conversamos.'
+    type: object
+    fields:
+    - name: p_1
+      label: 'Texto: ¿Tienes otra pregunta? La conversamos.'
+      type: string
+    - name: a_1
+      label: 'Botón o enlace: Escríbenos'
+      type: string
 - name: contacto
   label: Contacto
   type: file
@@ -1156,6 +1304,9 @@ content:
     - name: a_4
       label: 'Botón o enlace: Solicitar diagnóstico'
       type: string
+    - name: a_5
+      label: 'Botón o enlace: Preguntas'
+      type: string
   - name: pie
     label: Pie de página
     type: object
@@ -1192,4 +1343,7 @@ content:
       type: string
     - name: span_3
       label: 'Texto: Pacientes indicados, con respaldo.'
+      type: string
+    - name: a_7
+      label: 'Botón o enlace: Preguntas frecuentes'
       type: string
